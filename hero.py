@@ -199,37 +199,36 @@ class Hero():
 
 
    def accept_events(self):
-       self.base.accept(key_turn_left, self.turn_left)
-       self.base.accept(key_turn_left + '-repeat', self.turn_left)
-       self.base.accept(key_turn_right, self.turn_right)
-       self.base.accept(key_turn_right + '-repeat', self.turn_right)
+        self.base.accept(key_turn_left, self.turn_left)
+        self.base.accept(key_turn_left + '-repeat', self.turn_left)
+        self.base.accept(key_turn_right, self.turn_right)
+        self.base.accept(key_turn_right + '-repeat', self.turn_right)
+
+        self.base.accept(key_forward, self.forward)
+        self.base.accept(key_forward + '-repeat', self.forward)
+        self.base.accept(key_back, self.back)
+        self.base.accept(key_back + '-repeat', self.back)
+        self.base.accept(key_left, self.left)
+        self.base.accept(key_left + '-repeat', self.left)
+        self.base.accept(key_right, self.right)
+        self.base.accept(key_right + '-repeat', self.right)
 
 
-       self.base.accept(key_forward, self.forward)
-       self.base.accept(key_forward + '-repeat', self.forward)
-       self.base.accept(key_back, self.back)
-       self.base.accept(key_back + '-repeat', self.back)
-       self.base.accept(key_left, self.left)
-       self.base.accept(key_left + '-repeat', self.left)
-       self.base.accept(key_right, self.right)
-       self.base.accept(key_right + '-repeat', self.right)
+        self.base.accept(key_switch_camera, self.changeView)
 
 
-       self.base.accept(key_switch_camera, self.changeView)
+        self.base.accept(key_switch_mode, self.changeMode)
 
 
-       self.base.accept(key_switch_mode, self.changeMode)
+        self.base.accept(key_up, self.up)
+        self.base.accept(key_up + '-repeat', self.up)
+        self.base.accept(key_down, self.down)
+        self.base.accept(key_down + '-repeat', self.down)
 
 
-       self.base.accept(key_up, self.up)
-       self.base.accept(key_up + '-repeat', self.up)
-       self.base.accept(key_down, self.down)
-       self.base.accept(key_down + '-repeat', self.down)
+        self.base.accept(key_build, self.build)
+        self.base.accept(key_destroy, self.destroy)
 
 
-       self.base.accept(key_build, self.build)
-       self.base.accept(key_destroy, self.destroy)
-
-
-       self.base.accept(save_map, self.land.saveMap)
-       self.base.accept(load_map, self.land.loadMap)
+        self.base.accept(save_map, self.land.saveMap)
+        self.base.accept(load_map, self.land.loadMap)
