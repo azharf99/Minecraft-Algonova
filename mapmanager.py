@@ -106,7 +106,7 @@ class Mapmanager():
                 block.removeNode()
 
     
-    def savemap(self):
+    def saveMap(self):
         blocks = self.land.getChildren()
         with open('my_map.dat', 'wb') as fout:
             pickle.dump(len(blocks), fout)
